@@ -1,0 +1,1345 @@
+/* Configuração global da página */
+body {
+    margin: 0; 
+    font-family: Arial, sans-serif;
+    background-color: #eeeef5; /* Cor de fundo que aparecerá nas laterais */
+}
+
+/* --- ESTILOS DO CONTAINER PRINCIPAL (NOVAS REGRAS) --- */
+.page-container {
+    max-width: 900px; /* Largura máxima de todo o seu site */
+    width: 100%; /* Garante que ele ocupe toda a largura disponível (até 1200px) */
+    margin: 0 auto; /* CENTRALIZA O CONTAINER NA PÁGINA */
+    
+    box-shadow: /* Sombra para destacar o bloco central */
+}
+
+/* --- ESTILOS DO CABEÇALHO (HEADER) --- */
+.main-header {
+    height: 250px;
+    width: 100%; /* Agora ele ocupa 100% da largura do seu container de 1200px */
+    background-color: white; /* Mantido por segurança, mas o container já é branco */
+    /* Removida a sombra pois o .page-container agora tem uma */
+}
+
+
+/* Área que contém a logo e os textos */
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px; /* Adicionei um padding geral para dar respiro */
+    
+    /* REMOVIDO: max-width e margin auto, pois o container já faz isso */
+}
+
+/* Estilo para a Logo */
+.logo {
+    width: 100px; 
+    height: auto;
+    margin-bottom: 10px; 
+}
+
+/* Área dos textos */
+.text-area {
+    text-align: center;
+}
+
+/* Texto Principal */
+.header-content h1 {
+    font-size: 1.4em; 
+    color: #ff0d0d; 
+    margin: 5px 0 0 0; 
+    line-height: 1.2;
+}
+
+/* Lema */
+.lema {
+    font-size: 0.9em; 
+    color: #555;
+    margin: 5px 0 15px 0; 
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* --- ESTILOS DO MENU DE NAVEGAÇÃO (NAV) --- */
+.main-nav {
+    background-color: #ffffff;
+    border-top: 1px solid #ffffff;
+}
+
+.main-nav ul {
+    list-style: none; 
+    padding: 0 20px; /* Padding ajustado para respeitar as bordas */
+    margin: 0; /* Removido o margin auto, pois o NAV já tem 100% da largura do container */
+    display: flex; 
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+}
+
+.main-nav li {
+    margin: 0; 
+}
+
+.main-nav a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none; 
+    color: #333;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.main-nav a:hover {
+    background-color: #ff0000; 
+    color: white; 
+    }
+
+/* Estilo para o botão "Entrar" */
+.main-nav .btn-entrar {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border-radius: 4px;
+    padding: 10px 18px;
+    margin-left: 15px;
+    
+}
+
+.main-nav .btn-entrar:hover {
+    background-color: #ff1313;
+    color: white;
+    border-color: #ff1313;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- ESTILOS DO BANNER DE TRANSPARÊNCIA --- */
+.banner-transparencia {
+    width: 100%; /* Ocupa 100% da largura da tela */
+    height: 200px; /* Altura do banner (você pode ajustar este valor) */
+    
+    /* Configuração da imagem de fundo */
+    background-image: url('imagens/portal.png'); /* **Mude o caminho da imagem aqui** */
+    background-size: cover; /* Faz a imagem cobrir toda a área, sem repetição */
+    background-position: center center; /* Centraliza a imagem no container */
+    background-repeat: no-repeat; /* Garante que ela não repita */
+    
+    display: flex; /* Habilita o Flexbox para centralizar o texto */
+    justify-content: center; /* Centraliza o texto horizontalmente */
+    align-items: center; /* Centraliza o texto verticalmente */
+    text-align: center;
+}
+
+/* Camada escura sobre a imagem para destacar o texto (opcional, mas recomendado) */
+.banner-overlay {
+    background-color: rgba(0, 0, 0, 0.4); /* Fundo preto semi-transparente */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo do Texto */
+.banner-overlay h2 {
+    color: white; /* Texto branco para contraste */
+    font-size: 1.5em; /* Tamanho do título */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Sombra para o texto */
+    padding: 0 20px; /* Espaçamento interno */
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 1. TÍTULO EM VERMELHO */
+.captacoes-alternativas .section-title {
+    font-size: 1.4em;
+    color: #ff0d0d; /* Cor vermelha desejada */
+    
+    /* MUDANÇA: display: block para ocupar toda a linha */
+    display: block; 
+    text-align: left; /* Garante que o texto fique à esquerda */
+    
+    /* Centraliza o bloco do título dentro do container de 1200px */
+    margin: 40px 0 20px 0; 
+    
+    /* Adiciona um padding para alinhar com o conteúdo e o carrossel */
+    padding-left: 20px; 
+    padding-bottom: 5px;
+
+    box-sizing: border-box; /* Inclui padding na largura total */
+}
+
+/* O elemento pai não precisa mais de text-align: left, garantindo que o carrossel se centre */
+.captacoes-alternativas {
+    text-align: center; /* De volta ao padrão, o carrossel se beneficia */
+}
+
+/* 2. ESTRUTURA DO CARROSSEL */
+.carousel-container {
+    overflow: hidden; 
+    width: 100%;
+    margin: 0 auto;
+    
+    /* Ajustei o padding para harmonizar com o padding do título */
+    padding: 20px 0; 
+}
+
+/* O restante do CSS permanece o mesmo. */
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out; /* Suaviza a transição do slide */
+    width: max-content; /* Permite que todos os cards fiquem em uma linha */
+}
+
+.captacao-card {
+    min-width: 250px; /* Largura de cada card no carrossel */
+    margin: 0 10px; /* Espaçamento entre cards: 10px de cada lado (total de 20px) */
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px; 
+    overflow: hidden; 
+    background-color: white; 
+    
+    /* Regras repetidas foram removidas para clareza */
+    flex-shrink: 0; 
+}
+
+/* 3. CARD SUPERIOR (IMAGEM) */
+.card-image-wrapper {
+    flex-grow: 1;
+}
+
+.card-image-wrapper img {
+    width: 100%;
+    height: 200px; /* Altura da imagem (ajuste se necessário) */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+}
+
+/* 3. CARD INFERIOR (DETALHES) */
+.card-details-overlay {
+    background-color: rgba(255, 255, 255, 0.95); /* Fundo quase branco, semi-transparente */
+    padding: 15px;
+    text-align: left;
+    border-top: 1px solid #eee;
+}
+
+.card-details-overlay p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+/* Botão "Ver mais Detalhes" */
+.btn-detalhes {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    background-color: #ff0d0d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-detalhes:hover {
+    background-color: #cc0000;
+}
+
+
+/* 6. ESTILOS DO MODAL (CARD GRANDE) E DO FUNDO ESCURECIDO */
+.modal-backdrop {
+    position: fixed; /* Fica fixo na tela */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo escurecido */
+    display: none; /* COMEÇA ESCONDIDO */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Garante que fique acima de tudo */
+    backdrop-filter: blur(2px); /* Efeito de desfoque opcional */
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px; /* Border radius para o card grande */
+    max-width: 600px; /* Largura máxima do card de detalhes */
+    width: 90%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    transform: scale(0.9); /* Começa um pouco menor */
+    transition: transform 0.3s ease-out;
+}
+
+/* Efeito de destaque quando o modal está visível */
+.modal-backdrop.is-visible .modal-content {
+    transform: scale(1); /* Volta ao tamanho normal */
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-button:hover {
+    color: #ff0d0d;
+}
+
+.modal-content h2 {
+    color: #ff0d0d;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- ESTILOS DA SEÇÃO 'CONFIRA NOSSAS CAPTAÇÕES' --- */
+.captacoes-cta {
+    background-color: #ffffff; 
+    padding: 60px 20px;
+    margin-top: 50px; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-content {
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-between; /* Distribui espaço entre os lados */
+    max-width: 900px; 
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+
+/* Lado esquerdo (celulares) - AGORA GRUDADAS */
+.cta-left {
+    display: flex;
+    /* justify-content: flex-start;  Pode usar flex-start se quiser grudadas na esquerda */
+    justify-content: center; /* Mantido em center para centralizar o par de imagens */
+    align-items: center;
+    width: 40%; 
+    padding: 20px 0; /* Padding vertical, removido horizontal para não afetar o alinhamento */
+    box-sizing: border-box;
+    min-width: 300px;
+}
+
+
+.celular-img {
+    /* Define a largura de cada imagem para 50% do container pai, 
+       garantindo que ocupem o espaço de forma igual (100% total) */
+    width: 100%; 
+    max-width: 450px; /* Limita o tamanho máximo de cada celular para 150px */
+    height: auto;
+    object-fit: contain;
+    /* REMOVIDO: margin: 0 10px; */
+    margin: 0; /* Garante que não haja margem entre as imagens */
+}
+
+/* Lado direito (texto) */
+.cta-right {
+    width: 60%; 
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: left; 
+    min-width: 300px;
+}
+
+.cta-right h2 {
+    font-size: 2.5em; 
+    color: #000000; /* Fica melhor se o título grande for vermelho */
+    margin-bottom: 15px;
+    line-height: 1.1; 
+}
+
+.cta-right p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Estilo para o "Clique aqui" */
+.cta-link {
+    text-decoration: none; 
+    color: #ff0d0d; /* Cor vermelha para o link */
+    transition: color 0.3s;
+}
+
+.cta-link:hover {
+    color: #cc0000; 
+}
+
+.cta-link strong {
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .cta-content {
+        flex-direction: column; 
+    }
+
+    .cta-left, .cta-right {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .cta-left {
+        height: auto; /* Altura automática */
+        margin-bottom: 20px;
+    }
+
+    .celular-img {
+        width: 120px; 
+        margin: 0 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- ESTILOS DA SEÇÃO ACESSOS RÁPIDOS (PAINÉIS DA TRANSPARÊNCIA) --- */
+.acessos-rapidos {
+    padding: 40px 20px;
+    text-align: center; /* Centraliza o grid de botões */
+}
+
+/* Estilo do Título e da Linha Vertical */
+.acessos-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Alinha o conteúdo à esquerda */
+    margin-bottom: 25px;
+    padding-left: 10px; /* Pequeno espaçamento da borda do content-wrapper */
+}
+
+.acessos-title {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #333;
+    padding-left: 15px; /* Espaço entre a linha e o texto */
+    margin: 0;
+    line-height: 1; /* Garante que o texto fique bem alinhado com a linha */
+}
+
+/* Linha vertical ao lado da frase */
+.acessos-header::before {
+    content: '';
+    display: block;
+    width: 4px; /* Largura da linha */
+    height: 30px; /* Altura da linha (ajusta-se ao texto) */
+    background-color: #ff0d0d; /* Cor vermelha */
+    border-radius: 2px;
+}
+
+
+/* Grid dos Botões */
+.painel-grid {
+    display: grid;
+    /* 4 Colunas em telas grandes */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; /* Espaçamento entre os botões */
+    /* Garante que o grid fique visualmente centralizado na seção */
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+
+.painel-btn {
+    display: flex; /* Permite centralizar o texto verticalmente */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+    /* Estilo do Botão */
+    background-color: white; /* Botão branco */
+    color: #333;
+    text-decoration: none;
+    font-size: 0.95em;
+    font-weight: 500;
+    
+    height: 150px; /* Altura fixa do botão */
+    border-radius: 10px; /* Border radius solicitado */
+    
+    /* Sombra e Efeito de Hover */
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.1); /* Shadow solicitada */
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    font-weight: bold;
+}
+
+.painel-btn:hover {
+    color: #ff0d0d; /* Texto fica vermelho no hover */
+    box-shadow: 0 6px 15px rgba(255, 13, 13, 0.2); /* Sombra vermelha sutil */
+    transform: translateY(-2px);
+    border-color: #ff0d0d; /* Borda vermelha sutil */
+    
+}
+
+/* Responsividade: 2 Colunas em telas menores */
+@media (max-width: 992px) {
+    .painel-grid {
+        grid-template-columns: repeat(2, 1fr); /* De 4x2 muda para 2x4 */
+    }
+}
+
+@media (max-width: 576px) {
+    .painel-grid {
+        grid-template-columns: 1fr; /* 1 coluna em celulares */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- CONFIGURAÇÕES GLOBAIS BÁSICAS (Ajuste se necessário) --- */
+.section-title {
+    font-size: 2.2em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* --- SEÇÃO 1: CARROSSEL DE PROPAGANDA (CARD 50%) --- */
+.propaganda-carousel-section {
+    position: relative;
+    width: 50%; 
+    /* Centraliza e ajusta o espaço para o cabeçalho */
+    margin: 30px auto 0 auto; 
+    
+    height: 400px; /* Altura do card */
+    overflow: visible; /* CRÍTICO: Permite que o botão não seja cortado */
+    padding-bottom: 70px; /* Espaço para o botão e indicadores ficarem abaixo */
+}
+
+.propaganda-carousel-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* CRÍTICO: Esconde os slides laterais */
+    border-radius: 15px; /* Bordas arredondadas do card */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); /* Sombra suave */
+}
+
+.propaganda-carousel-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out; 
+}
+
+.propaganda-slide {
+    min-width: 100%; 
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.propaganda-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* --- INDICADORES DA PROPAGANDA --- */
+.propaganda-indicators {
+    position: absolute;
+    bottom: 5px; /* Posição ABAIXO do botão */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+}
+
+.propaganda-dot {
+    height: 8px;
+    width: 8px;
+    background-color: #EEEEF5;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.propaganda-dot.active {
+    background-color: #ff0d0d;
+}
+
+/* --- BOTÃO "ENTRE EM CONTATO" (FLUTUANTE NO CARD 1) --- */
+.btn-contato {
+    position: absolute;
+    bottom: 45px; /* Posição sobre a imagem, ajuste para cima/baixo se precisar */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999; /* ACIMA DE TUDO */
+    
+    background-color: #ff0d0d;
+    color: #EEEEF5;
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 13, 13, 0.5);
+    transition: background-color 0.3s, transform 0.3s;
+    white-space: nowrap; 
+}
+
+.btn-contato:hover {
+    background-color: #cc0000;
+    transform: translateX(-50%) translateY(-2px); 
+}
+
+/* ------------------------------------------------------------- */
+/* --- SEÇÃO 2: CARROSSEL DE GALERIA (65%) --- */
+/* ------------------------------------------------------------- */
+.gallery-carousel-section {
+    padding: 60px 0 100px 0;
+    text-align: center;
+    background-color: #EEEEF5;
+    position: relative;
+}
+
+.gallery-carousel-container {
+    position: relative;
+    width: 100%; 
+    height: 100%;
+    margin: 0 auto;
+    overflow: hidden; 
+    border-radius: 10px;
+    
+}
+
+.gallery-carousel-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out; 
+}
+
+.gallery-slide {
+    min-width: 100%; 
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-img {
+    width: 65%;
+    height: 65%;
+    object-fit: cover;
+    display: block;
+}
+
+/* --- INDICADORES DA GALERIA --- */
+.gallery-indicators {
+    position: absolute;
+    bottom: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+}
+
+.gallery-dot {
+    height: 10px;
+    width: 10px;
+    background-color: #EEEEF5;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.gallery-dot.active {
+    background-color: #ff0d0d;
+    border-color: #ff0d0d;
+}
+
+/* --- BOTÃO DE CONTATO DA GALERIA (DESTAQUE 2) --- */
+.btn-contato-gallery {
+    background-color: #ff0d0d;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 30px; 
+    box-shadow: 0 4px 10px rgba(255, 13, 13, 0.3);
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-contato-gallery:hover {
+    background-color: #cc0000;
+    transform: translateY(-2px);
+}
+
+/* ------------------------------------------------------------- */
+/* --- MODAL DE CONTATO (O Card que abre com o Fundo Escuro) --- */
+/* ------------------------------------------------------------- */
+
+/* CRÍTICO: FUNDO ESCURO (BACKDROP) */
+.modal-backdrop {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Fundo preto escuro */
+    z-index: 1000; /* Prioridade máxima */
+    display: none; /* Escondido por padrão */
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.modal-backdrop.is-visible {
+    opacity: 1;
+}
+
+/* Conteúdo do Modal (Card de Contato) */
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 1001;
+    max-width: 450px; 
+    text-align: center;
+    max-height: 80%;
+}
+
+/* Estilos de conteúdo do modal (reutilizados) */
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2em;
+    font-weight: bold;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+}
+.contato-modal h3 {
+    color: #ff0d0d;
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+.contato-modal p {
+    color: #555;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+.contato-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+.contato-option {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.contato-option img {
+    width: 30px;
+    height: 30px;
+    margin-right: 15px;
+}
+/* ... (Inclua todos os outros estilos de .contato-option:hover e .info-empresa aqui) ... */
+
+/* ------------------------------------------------------------- */
+/* --- RESPONSIVIDADE GERAL --- */
+/* ------------------------------------------------------------- */
+@media (max-width: 768px) {
+    /* PROPAGANDA */
+    .propaganda-carousel-section {
+        width: 95%;
+        height: 300px; 
+        padding-bottom: 50px;
+    }
+    .btn-contato {
+        font-size: 1em;
+        padding: 10px 25px;
+        bottom: 35px;
+    }
+    .propaganda-indicators {
+        bottom: 10px;
+    }
+
+    /* GALERIA */
+    .gallery-carousel-section {
+        padding: 40px 0 80px 0;
+    }
+    .gallery-carousel-container {
+        width: 95%; 
+        height: 300px;
+    }
+}
+
+
+
+
+/* --- MODAL DE CONTATO: EFEITOS DE HOVER --- */
+
+.contato-option {
+    /* ... (outros estilos) ... */
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s; /* Adiciona transição suave */
+}
+
+/* 1. HOVER WHATSAPP: Fundo Verde */
+.contato-option.whatsapp:hover {
+    background-color: #25D366; /* Verde do WhatsApp */
+    color: white;
+}
+/* Altera a cor do ícone para branco no hover */
+.contato-option.whatsapp:hover img {
+    filter: brightness(0) invert(1); 
+}
+
+/* 2. HOVER TELEFONE: Fundo Azul */
+.contato-option.telefone:hover {
+    background-color: #007bff; /* Azul padrão */
+    color: white;
+}
+/* Altera a cor do ícone para branco no hover */
+.contato-option.telefone:hover img {
+    filter: brightness(0) invert(1);
+}
+
+/* 3. HOVER E-MAIL: Fundo Vermelho */
+.contato-option.email:hover {
+    background-color: #ff0d0d; /* Seu vermelho principal */
+    color: white;
+}
+/* Altera a cor do ícone para branco no hover */
+.contato-option.email:hover img {
+    filter: brightness(0) invert(1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- SEÇÃO BENFEITOR (Geral) --- */
+.benfeitor-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.benfeitor-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    /* Faz a separação LADO ESQUERDO (Texto) e LADO DIREITO (Simulador) */
+    justify-content: space-between; 
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+/* --- LADO ESQUERDO (Título) --- */
+.benfeitor-left {
+    flex: 0 0 40%; /* Ocupa 40% da largura */
+    padding-top: 50px;
+}
+
+.title-wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.vertical-line {
+    width: 8px;
+    height: 90px; /* Altura da linha para cobrir o texto */
+    background-color: #ff0d0d; /* Cor vermelha */
+    margin-right: 15px;
+    border-radius: 4px;
+}
+
+.benfeitor-title {
+    font-size: 3em;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #333;
+}
+
+.benfeitor-subtitle {
+    font-size: 1.2em;
+    color: #555;
+    margin-left: 23px; /* Alinha com o texto principal */
+}
+
+/* --- LADO DIREITO (Simulador e Cards) --- */
+.benfeitor-right {
+    flex: 0 0 55%; /* Ocupa 55% da largura */
+    padding: 20px;
+}
+
+.simulador-header h3 {
+    font-size: 1.5em;
+    color: #ff0d0d;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.simulador-form {
+    background-color: #f7f7f7;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    text-align: center; /* NOVO: Centraliza o botão */
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    padding: 0 10px;
+}
+
+.form-group:first-child {
+    padding-left: 0;
+}
+.form-group:last-child {
+    padding-right: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+    font-size: 0.9em;
+}
+
+select, input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* NOVO: Estilo para o botão centralizado */
+.simular-btn {
+    background-color: #ff0d0d;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    /* Removido o float: right */
+    margin-top: 20px;
+    display: inline-block; /* Necessário para centralizar */
+}
+
+.simular-btn:hover {
+    background-color: #cc0000;
+}
+
+/* --- CARDS DE IMPACTO --- */
+.impacto-cards {
+    display: none; /* NOVO: Inicia ESCONDIDO */
+    justify-content: space-between;
+    gap: 20px;
+    opacity: 0; /* Para transição suave */
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* NOVO: Classe para exibir os cards ao clicar no botão */
+.impacto-cards.visible {
+    display: flex; /* EXIBE os cards */
+    opacity: 1; 
+}
+
+.impacto-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 20px 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.impacto-card:hover {
+    transform: translateY(-5px);
+}
+
+.impacto-icon {
+    font-size: 2.5em; 
+    margin-bottom: 10px;
+}
+
+.impacto-value {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #ff0d0d; 
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.impacto-label {
+    font-size: 0.9em;
+    color: #555;
+    text-align: center;
+}
+
+/* Estilo especial para o card de "Vidas Salvas" */
+.impacto-card.card-destaque {
+    border-top: 5px solid #ff0d0d; 
+}
+.impacto-card.card-destaque .impacto-icon {
+    color: #ff0d0d; 
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 992px) {
+    .benfeitor-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .benfeitor-left, .benfeitor-right {
+        flex: 0 0 100%;
+        width: 100%;
+        padding: 0 20px;
+    }
+    
+    .benfeitor-title {
+        font-size: 2.5em;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-group {
+        padding: 0;
+        margin-bottom: 15px;
+    }
+
+    .impacto-cards {
+        /* Garante que o display seja flex no mobile quando visível */
+        display: none; /* Mantém a regra de esconder por padrão */
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .impacto-cards.visible {
+        display: flex;
+    }
+
+    .impacto-card {
+        flex: 0 0 calc(50% - 7.5px); /* 2 cards por linha */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- LINHA DIVISÓRIA --- */
+.footer-divider {
+    border: none;
+    height: 5px; 
+    background-color: #ff0d0d; 
+    margin: 0;
+    width: 100%;
+}
+
+/* --- ESTILOS DO RODAPÉ SIMPLIFICADO --- */
+.main-footer {
+    background-color: #111; 
+    color: #ccc;
+    padding-top: 50px;
+    font-size: 0.9em;
+}
+
+.footer-content-wrapper {
+    /* Centraliza o wrapper e limita a largura */
+    max-width: 1000px; /* Reduzimos um pouco a largura máxima */
+    margin: 0 auto;
+    padding: 0 20px 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    text-align: left; /* Mantém o alinhamento de texto dentro das colunas */
+}
+
+.footer-column {
+    /* Três colunas, cada uma com cerca de 33.33% */
+    flex-basis: calc(33.33% - 20px); 
+    min-width: 250px; 
+}
+
+/* Estilo dos Títulos das Colunas */
+.main-footer h4 {
+    color: white;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 8px;
+}
+
+/* --- COLUNA 1: LOGO E CONTATO --- */
+.footer-logo {
+    max-width: 120px; /* Logo menor */
+    margin-bottom: 15px;
+}
+
+.info-contato p {
+    margin: 5px 0;
+}
+
+/* --- LINKS E ÍCONES --- */
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ff0d0d;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* O .social-icon agora serve apenas como um container de link */
+.social-icon {
+    width: 35px; /* Largura total do ícone/link */
+    height: 35px; /* Altura total do ícone/link */
+    border-radius: 50%;
+    overflow: hidden; /* Garante que a imagem fique dentro do círculo */
+    display: block;
+    transition: transform 0.2s;
+}
+
+.social-icon:hover {
+    /* Adiciona um pequeno efeito de zoom ao passar o mouse */
+    transform: scale(1.1); 
+}
+
+/* Novo estilo para a imagem dentro do ícone */
+.social-img {
+    width: 100%; /* Faz a imagem preencher todo o container */
+    height: 100%;
+    object-fit: cover; /* Garante que a imagem se ajuste bem */
+}
+
+/* Você pode adicionar um leve fundo cinza se os ícones não forem coloridos/brancos */
+.social-icon {
+    background-color: #222; 
+}
+
+.social-icon:hover {
+    /* No hover, você pode mudar o background do círculo para a cor vermelha */
+    background-color: #ff0d0d; 
+}
+
+/* --- FAIXA INFERIOR DO FOOTER --- */
+.footer-bottom {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 15px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #999;
+    font-size: 0.8em;
+}
+
+/* --- RESPONSIVIDADE DO FOOTER (Centralização em Mobile) --- */
+@media (max-width: 850px) {
+    .footer-content-wrapper {
+        flex-direction: column;
+        text-align: center; /* CENTRALIZA TODO O TEXTO EM TELAS MENORES */
+        gap: 30px;
+    }
+    
+    .footer-column {
+        flex-basis: 100%;
+        min-width: auto;
+    }
+    
+    .footer-column h4 {
+        border-bottom: none; /* Remove a linha de baixo do título em mobile */
+    }
+    
+    /* Centraliza a logo e os ícones */
+    .footer-logo {
+        margin: 0 auto 15px auto;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+}
